@@ -1,0 +1,6 @@
+export enum ErrorCode {
+  NOT_FOUND = 1001,
+  INVALID_INPUT = 1002,
+  UNAUTHORIZED = 1003,
+  SERVER_ERROR = 1004,
+}

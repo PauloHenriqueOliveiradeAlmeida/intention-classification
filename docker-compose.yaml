@@ -1,0 +1,11 @@
+services:
+  mongodb:
+    image: mongo:6.0
+    restart: on-failure
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: xyz
+    ports:
+      - "27017:27017"
+    volumes:
+      - ./mongo-data:/data/db
